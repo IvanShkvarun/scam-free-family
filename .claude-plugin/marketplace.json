@@ -10,7 +10,7 @@
       "name": "scam-free-family",
       "source": "./",
       "description": "Free scam protection for families: a family safe phrase and fridge card, what to do after a scam and where to report it, and a scam-or-legit quiz for the whole family.",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "category": "security",
       "tags": [
         "scam-prevention",
