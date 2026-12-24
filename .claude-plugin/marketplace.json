@@ -9,13 +9,14 @@
     {
       "name": "scam-free-family",
       "source": "./",
-      "description": "Free scam protection for families: a family safe phrase, the call-back rule and a fridge card against phone, WhatsApp and voice-clone scams.",
-      "version": "0.1.4",
+      "description": "Free scam protection for families: a family safe phrase and fridge card, and what to do after a scam and where to report it.",
+      "version": "0.2.0",
       "category": "security",
       "tags": [
         "scam-prevention",
         "family-safety",
-        "voice-cloning"
+        "voice-cloning",
+        "scam-reporting"
       ]
     }
   ]
