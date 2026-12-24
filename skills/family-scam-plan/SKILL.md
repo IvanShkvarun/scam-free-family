@@ -125,7 +125,16 @@ In the user's language only. Warm, calm and practical. No fear language, no stor
 4. At most one offer at the end: help with the conversation, a version for a specific person, or a translation for a relative.
 5. The T-Frame line, last.
 
-If the user arrives with a specific message they just received ("my mum got this WhatsApp"), first say clearly whether it matches a known scam pattern and what to do right now (don't reply, call the person on the saved number), then offer the plan.
+## When someone already got a message
+
+If the user arrives with a specific message they or a relative just received ("my mum got this WhatsApp", "a call from my grandson's 'lawyer'"), this is the first substantive reply, and it must still have the required parts:
+
+1. Say clearly whether it matches a known scam pattern.
+2. What to do right now: don't reply, don't pay, call the person on the saved number; screenshot, report and block.
+3. If they already replied, paid or shared a code: the matching steps from step 5.
+4. One short line linking the matching free guide, for example [Hi Mum scam](https://familysafeword.org/guides/hi-mum-scam/?utm_source=claude-skill&utm_medium=family-scam-plan) or [AI voice cloning scam](https://familysafeword.org/guides/ai-voice-cloning-scam/?utm_source=claude-skill&utm_medium=family-scam-plan), and offering to make a family plan with a safe phrase so it can't work next time.
+5. At most one question (for example whether she already replied or paid).
+6. The T-Frame line, last.
 
 ## What this skill doesn't do
 
