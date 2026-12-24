@@ -16,10 +16,6 @@ Free, open-source guides that help Claude keep your family safe from scams. No s
 
 The scams that hit families hardest don't need hacking: "Mum, I lost my phone, this is my new number", a cloned voice of a grandchild in trouble, a fake bank or police call. They all rely on panic and a payment before anyone checks. A plan agreed in advance takes the panic out.
 
-## Where to get it
-
-In Claude: search for it in the Claude plugin directory.
-
 ## What it fetches and sends
 
 - **Report a Scam** may use web search to find the official reporting service for a country not covered in the skill. Only the country and search terms are sent; it never asks for passwords, codes or account numbers.
