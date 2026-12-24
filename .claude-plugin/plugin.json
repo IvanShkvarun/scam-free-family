@@ -1,0 +1,18 @@
+{
+  "name": "scam-free-family",
+  "displayName": "Scam-Free Family",
+  "version": "0.1.0",
+  "description": "Free scam protection for families, from the Trusterity team. Family Scam Plan builds a family safe phrase, the call-back rule and a one-page fridge card against phone, WhatsApp and voice-clone scams.",
+  "author": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "homepage": "https://github.com/IvanShkvarun/scam-free-family",
+  "repository": "https://github.com/IvanShkvarun/scam-free-family",
+  "license": "Apache-2.0",
+  "keywords": ["scam-prevention", "family-safety", "voice-cloning", "elder-fraud", "phishing", "security-awareness"],
+  "documentationUrl": "https://github.com/IvanShkvarun/scam-free-family#readme",
+  "supportUrl": "https://github.com/IvanShkvarun/scam-free-family/issues",
+  "privacyPolicyUrl": "https://trusterity.io/privacy-policy",
+  "termsOfServiceUrl": "https://trusterity.io/terms-of-service"
+}
