@@ -26,7 +26,7 @@ You need two things. Ask only for what you don't already know, in one short ques
    - **B**: Clicked a link or opened an attachment, didn't enter anything.
    - **C**: Entered a password, card details or bank login, or shared a code.
    - **D**: Sent money, gift cards or crypto, or let someone pay "on your behalf".
-   - **E**: Installed an app or gave someone remote access to the phone or computer.
+   - **E**: Added an unknown app or gave someone remote access to the phone or computer.
    - **F**: Scammed over a longer time: romance, investment, fake job, fake shop, rental.
 2. **Which country** they live in (for reporting), if not clear from the conversation.
 
@@ -43,7 +43,7 @@ Never ask for passwords, codes, card numbers or full bank account numbers. If th
 
 **B. Clicked, entered nothing**
 - Close the page. Don't enter anything if it reopens.
-- On a phone: check for newly installed apps you don't recognise and remove them.
+- On a phone: check for new apps you don't recognise and remove them.
 - Change the password of the account the message pretended to be from, typed in yourself, not via the link.
 - Watch the account and bank for a few days.
 
