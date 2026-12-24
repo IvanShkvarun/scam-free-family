@@ -2,7 +2,7 @@
 
 **Free scam protection for families, from the [Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfreefamily) team.**
 
-Open-source Agent Skills: plain-text instructions that teach an AI agent, such as Claude, how to help your family stay safe from scams. No sign-up, nothing to set up on your computer, nothing calls Trusterity's servers.
+Free, open-source guides that help Claude keep your family safe from scams. No sign-up, and nothing calls Trusterity's servers.
 
 ## The checks
 
