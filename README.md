@@ -2,7 +2,7 @@
 
 **Free scam protection for families, from the [Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfreefamily) team.**
 
-Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): plain-text instructions that teach an AI agent, such as Claude, how to help your family stay safe from scams. No sign-up, nothing to install on your computer, nothing calls Trusterity's servers.
+Open-source Agent Skills: plain-text instructions that teach an AI agent, such as Claude, how to help your family stay safe from scams. No sign-up, nothing to set up on your computer, nothing calls Trusterity's servers.
 
 ## The checks
 
@@ -16,18 +16,9 @@ Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): 
 
 The scams that hit families hardest don't need hacking: "Mum, I lost my phone, this is my new number", a cloned voice of a grandchild in trouble, a fake bank or police call. They all rely on panic and a payment before anyone checks. A plan agreed in advance takes the panic out.
 
-## Install
+## Where to get it
 
-**Claude Code**:
-
-```
-/plugin marketplace add IvanShkvarun/scam-free-family
-/plugin install scam-free-family@trusterity-family
-```
-
-**Claude apps**: once listed, install it from the Claude plugin directory.
-
-**Other agents** that read the open Agent Skills format: copy the folders in `skills/` to wherever your agent loads skills from.
+In Claude: search for it in the Claude plugin directory.
 
 ## What it fetches and sends
 
